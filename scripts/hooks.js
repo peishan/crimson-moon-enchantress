@@ -11509,6 +11509,87 @@ const HOOKS = {
 "p": false,
 "s": "art"
 }
+],
+"905": [
+{
+"id": "the_jingchen_archives_confirm_su_yu_hunted_demons_before_her_royal_duties",
+"d": "In Jingchen's royal archive of demon-hunter records Liechen finds entries showing his mother Su Yu took part in investigations and a patrol (Qingshan, a rampaging spirit beast, Duanlu Gorge) before assuming her royal responsibilities, and the king and queen say she was never content to stay within the palace",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"906": [
+{
+"id": "the_jingchen_hunters_teach_that_tracking_depends_on_judgement_and_on_relying_on_others",
+"d": "At the royal training grounds Su Chengjun teaches that tracking is tied to judgement and that no hunter can observe every detail or hold all the expertise alone; Liechen and the companions describe how their different roles complement one another",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"907": [
+{
+"id": "liechen_finds_su_yus_entry_in_the_jingchen_hunters_register_crediting_a_multi_specialist_team",
+"d": "In the Hunters' Register, organised by individual hunters and their specialisations, Liechen finds his mother's entry listing a riverside investigation, support in sealing an anomalous formation and a joint operation with a multi-specialist team, with credit shared among several hunters",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"908": [
+{
+"id": "the_group_sees_a_jingchen_hunters_protective_formation_and_learns_how_its_maintenance_was_shared_between_specialists",
+"d": "Su Chengjun shows the group an old protective formation beneath a mountain passage whose stone anchors follow the spiritual flow and which was maintained by trackers, formation specialists, sealers and protectors working together so that travellers never had to know it was there",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"909": [
+{
+"id": "liechen_finds_su_yus_unfinished_report_on_an_unfamiliar_presence_on_the_western_mountain_route",
+"d": "In the royal archive Liechen finds his mother's Investigation Report on a spiritual disturbance and an unfamiliar presence along the Western Mountain Route, led by her with the Route Patrol Unit; the last entry stops mid-investigation and the Sage says the investigation did not end there",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"910": [
+{
+"id": "the_maintenance_register_names_su_yus_team_lu_heng_wei_qifeng_and_shen_miao_on_the_western_mountain_route",
+"d": "A smaller archive room holds the Western Mountain Route maintenance register, which names Su Yu's team (the tracker Lu Heng, the formation specialist Wei Qifeng and the sealer Shen Miao) and concludes that the route was made stable and safe; Liechen sees his mother's journey involved a larger group than her report showed",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"911": [
+{
+"id": "liechen_visits_su_yus_preserved_rooms_in_zhaohua_palace_and_hears_of_her_quiet_ordinary_life",
+"d": "The former king and queen of Jingchen show Liechen the rooms where Su Yu lived, preserved in Zhaohua Palace, and tell him how she read by the window, forgot her tea, asked too many questions, wandered beyond the palace and always came home when she could",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"912": [
+{
+"id": "su_yu_studied_the_royal_arts_to_understand_whom_they_were_meant_to_protect",
+"d": "Su Yu's parents tell Liechen she was never content to learn only from her tutors, wanted first to understand how the kingdom was protected, studied the family techniques with the hunter's practical disciplines, and wanted to know what the techniques were for and whom they protected",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"913": [
+{
+"id": "su_yus_parents_let_her_take_the_road_as_her_judgement_grew_and_liechen_sees_her_courage_began_in_the_wish_to_see_the_world",
+"d": "Su Chengjun and Wanyi tell Liechen they let Su Yu travel only gradually as her judgement grew, that she always sent word home, and that they could not ask her to give up the life she had found; Liechen sees her courage began with the simple determination to see the world for herself",
+"t": "event",
+"p": false,
+"s": "art"
+}
 ]
 };
 const HOOK_TITLES = {"1": "The Witch Beneath Eight Moons", "2": "Title to Confirm", "3": "Title to Confirm", "4": "Title to Confirm", "5": "The Crimson Fairy", "6": "Rage", "7": "Title to Confirm", "8": "Title to Confirm", "9": "Title to Confirm", "10": "Title to Confirm", "11": "Title to Confirm", "12": "Title to Confirm", "13": "Title to Confirm", "14": "Title to Confirm", "15": "Title to Confirm", "16": "Title to Confirm", "17": "The Prisoner", "18": "Title to Confirm", "19": "Xiyu's Thoughts", "20": "A Deep Bond", "21": "Warming Up to Him", "22": "Bonded", "23": "Exploring the Ice Temple", "24": "Accepting Fate", "25": "The Frozen Passage", "26": "Teleportation", "27": "Title to Confirm", "28": "Deeply Weakened", "29": "The Price of Love", "30": "Title and Script to Confirm", "31": "The Ritual Chamber", "32": "Embracing Her Feelings", "33": "Rainbow Dream", "34": "Heinous Intent", "35": "Gratification", "36": "Xiao Tian's Memories", "37": "The Duty of a Lesser Male", "38": "Communication", "39": "Return to the Island"};

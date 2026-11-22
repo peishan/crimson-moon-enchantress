@@ -11428,6 +11428,87 @@ const HOOKS = {
 "p": false,
 "s": "art"
 }
+],
+"896": [
+{
+"id": "the_two_couples_make_their_private_vows_at_the_shrine_of_everlasting_vows_in_jingchen_kingdom",
+"d": "In Jingchen Kingdom Xiyu and Cangyuan and Qiumin and Ya'Xing offer incense and make their private vows at the Shrine of Everlasting Vows and tie four red ribbons on the wishing tree; Liechen looks to the hills beyond, wondering what remains of his mother's life",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"897": [
+{
+"id": "the_group_rests_after_the_vows_and_liechen_decides_to_look_for_those_who_remember_his_mother_before_she_was_queen",
+"d": "After the shrine the group rests in a garden: Xiyu and Cangyuan and Qiumin and Ya'Xing agree to learn together, Zhilei wonders about a future relationship while Xiao Yan quietly wonders about someone choosing to walk beside him, and Liechen wants to find people who remember his mother before she became queen",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"898": [
+{
+"id": "the_group_decides_to_travel_to_jingchen_kingdom_to_see_liechens_mothers_former_palace",
+"d": "At the inn the group jokes about the two weddings, makes no plans yet, and agrees to go to Jingchen Kingdom to visit Liechen's mother's former palace before deciding their next destination",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"899": [
+{
+"id": "liechen_prepares_to_present_himself_to_his_grandparents_in_jingchen_as_the_son_of_su_yuan_with_his_mothers_jade_pendant",
+"d": "On the river road to Jingchen Kingdom Liechen, carrying his mother's white-jade crescent-moon pendant, has prepared to enter his grandparents' household not as a prince but as the son of Su Yuan, his mother Su Yu's cousin; Zhilei quietly watches Xiao Yan and is content to walk the same road",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"900": [
+{
+"id": "liechen_asks_the_former_king_and_queen_of_jingchen_for_an_audience_as_a_student_of_su_yu",
+"d": "In Jingchen's capital Liechen plans how to present himself, goes to his mother's former residence the next morning as Su Liechen, a former student of Lady Su Yu, and the former king and queen agree to receive him",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"901": [
+{
+"id": "the_former_king_and_queen_of_jingchen_recognise_su_yus_pendant_and_receive_liechen_as_her_student",
+"d": "Liechen, introduced as Su Liechen, a student of Princess Su Yu, shows the former king Su Chengjun and queen Chen Wanyi of Jingchen the crescent-moon jade pendant; the queen recognises it as their daughter's and they invite him to sit and ask what kind of teacher she was",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"902": [
+{
+"id": "liechen_introduces_his_companions_to_his_grandparents_and_they_are_welcomed_to_stay_at_the_residence",
+"d": "Liechen presents his eight companions and the Sage to the retired king and queen of Jingchen, who welcome them and tell them to treat the residence as their home during their stay",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"903": [
+{
+"id": "liechen_is_accepted_by_the_jingchen_royal_family_as_su_yuans_son_and_a_nephew_of_su_yu",
+"d": "The former king and queen of Jingchen recognise the Su family sealing art in Liechen's practice and he tells them he is Su Yuan's son, Su Yu's nephew, which they accept without suspecting he is her son",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"904": [
+{
+"id": "liechen_learns_the_three_principles_of_the_jingchen_royal_hunters_and_that_his_own_techniques_follow_them",
+"d": "The former king and queen of Jingchen show the group the royal training grounds and teach the three principles of the royal hunters: observation, restraint and protection; Liechen finds his own techniques, including Subdue, Not Slay, follow the same tradition his mother Su Yu inherited",
+"t": "event",
+"p": false,
+"s": "art"
+}
 ]
 };
 const HOOK_TITLES = {"1": "The Witch Beneath Eight Moons", "2": "Title to Confirm", "3": "Title to Confirm", "4": "Title to Confirm", "5": "The Crimson Fairy", "6": "Rage", "7": "Title to Confirm", "8": "Title to Confirm", "9": "Title to Confirm", "10": "Title to Confirm", "11": "Title to Confirm", "12": "Title to Confirm", "13": "Title to Confirm", "14": "Title to Confirm", "15": "Title to Confirm", "16": "Title to Confirm", "17": "The Prisoner", "18": "Title to Confirm", "19": "Xiyu's Thoughts", "20": "A Deep Bond", "21": "Warming Up to Him", "22": "Bonded", "23": "Exploring the Ice Temple", "24": "Accepting Fate", "25": "The Frozen Passage", "26": "Teleportation", "27": "Title to Confirm", "28": "Deeply Weakened", "29": "The Price of Love", "30": "Title and Script to Confirm", "31": "The Ritual Chamber", "32": "Embracing Her Feelings", "33": "Rainbow Dream", "34": "Heinous Intent", "35": "Gratification", "36": "Xiao Tian's Memories", "37": "The Duty of a Lesser Male", "38": "Communication", "39": "Return to the Island"};

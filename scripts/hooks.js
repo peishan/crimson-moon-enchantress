@@ -11653,6 +11653,60 @@ const HOOKS = {
 "p": false,
 "s": "art"
 }
+],
+"921": [
+{
+"id": "su_yu_and_jing_zhaoheng_have_a_son_named_su_liechen_with_the_princely_name_jing_ruichen",
+"d": "Su Yu and Jing Zhaoheng build a home while she keeps travelling and he works on the concerns she brings back, learn to trust each other's independence, and have a son whom they name Su Liechen (苏烈尘), princely name Jing Ruichen: the son of two kingdoms",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"922": [
+{
+"id": "liechen_leaves_jingchen_with_su_yus_keepsakes_and_a_sense_of_belonging_among_his_grandparents",
+"d": "Liechen spends a last few days with his grandparents in Jingchen, hears stories of Su Yu as a girl, reads old records of her years at the palace, and is given a parcel of her keepsakes; he leaves with a sense of belonging and an invitation to return",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"923": [
+{
+"id": "the_group_leaves_jingchen_and_plans_a_double_village_wedding_hosted_by_the_sage_near_the_foothills",
+"d": "The group leaves Jingchen after a warm farewell from Liechen's grandparents and, in a peaceful village by the foothills, decides to hold the weddings of Xiyu and Cangyuan and of Qiumin and Ya'Xing there, with the Sage presiding",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"924": [
+{
+"id": "xiyu_and_cangyuan_are_married_in_the_village_by_the_foothills_with_the_sage_presiding",
+"d": "In a village by the foothills, in a double wedding presided over by the Sage, Xiyu and Cangyuan exchange vows before their friends and the village and become husband and wife",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"925": [
+{
+"id": "qiumin_and_yaxing_are_married_and_the_village_celebrates_both_weddings_with_a_feast",
+"d": "Qiumin and Ya'Xing exchange vows and are married, the Sage blesses the four newlyweds, the village feasts, and Xiyu and Cangyuan share a quiet moment beneath the lanterns as husband and wife",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"926": [
+{
+"id": "demon_beasts_attack_the_wedding_feast_and_a_man_and_a_young_woman_halt_them_with_an_unsettling_presence",
+"d": "At the wedding celebration demon beasts rampage through the crowd until an unnamed bearded man in a black cloak and a young woman with purple eyes in a lilac gown step forward and halt the chaos with an unsettling presence",
+"t": "event",
+"p": false,
+"s": "art"
+}
 ]
 };
 const HOOK_TITLES = {"1": "The Witch Beneath Eight Moons", "2": "Title to Confirm", "3": "Title to Confirm", "4": "Title to Confirm", "5": "The Crimson Fairy", "6": "Rage", "7": "Title to Confirm", "8": "Title to Confirm", "9": "Title to Confirm", "10": "Title to Confirm", "11": "Title to Confirm", "12": "Title to Confirm", "13": "Title to Confirm", "14": "Title to Confirm", "15": "Title to Confirm", "16": "Title to Confirm", "17": "The Prisoner", "18": "Title to Confirm", "19": "Xiyu's Thoughts", "20": "A Deep Bond", "21": "Warming Up to Him", "22": "Bonded", "23": "Exploring the Ice Temple", "24": "Accepting Fate", "25": "The Frozen Passage", "26": "Teleportation", "27": "Title to Confirm", "28": "Deeply Weakened", "29": "The Price of Love", "30": "Title and Script to Confirm", "31": "The Ritual Chamber", "32": "Embracing Her Feelings", "33": "Rainbow Dream", "34": "Heinous Intent", "35": "Gratification", "36": "Xiao Tian's Memories", "37": "The Duty of a Lesser Male", "38": "Communication", "39": "Return to the Island"};

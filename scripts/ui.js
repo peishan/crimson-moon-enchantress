@@ -3,7 +3,7 @@
    ===================================================================== */
 const TABS = [['journal','📖 Journal'],['rewards','🎁 Rewards'],['base','🏠 Bases'],['party','👥 Party'],['sage','🧙 Sage'],['gates','🔓 Gates'],['wilds','🌲 Wilds'],['skirmish','🎲 Skirmish'],['inns','🍵 Inns & Rest'],['herbal','🌿 Herbalism'],['board','📋 Quest Board'],['bounties','📜 Bounties'],['confidants','💬 Confidants'],['seal','🔎 Seal & Sites'],['temple','🏯 Temple'],['cast','🎴 Cast'],['deeds','🏆 Deeds'],['training','🎯 Simulation'],
               ['inventory','🎒 Items'],['bestiary','📕 Bestiary'],['save','💾 Save'],['dev','🛠️ Dev']];
-const NPC_NAMES = {suchengjun:'👑 Su Chengjun 苏承钧', chenwanyi:'👑 Chen Wanyi 陈婉仪', yuelan:'🌸 Shangguan Yuelan', yihai:'🚢 Zhan Yihai', mingyue:'🌸 Ming Yue', yunhe:'🌿 Yun He', yunlong:'🌿 Yun Long'};
+const NPC_NAMES = {suyu:'🌙 Su Yu', jingzhaoheng:'👑 Jing Zhaoheng 景昭衡', suchengjun:'👑 Su Chengjun 苏承钧', chenwanyi:'👑 Chen Wanyi 陈婉仪', yuelan:'🌸 Shangguan Yuelan', yihai:'🚢 Zhan Yihai', mingyue:'🌸 Ming Yue', yunhe:'🌿 Yun He', yunlong:'🌿 Yun Long'};
 let tab = 'journal', sel = 'xiyu', openCh = null, origin = 'journal', trSel = 0, trLv = 5, itemHero = 'xiyu', flash = [], castOpen = null;
 const STAT_SCALE = {hp:420,mp:200,atk:130,mag:130,def:100,spd:90};
 const STAT_NAME = {hp:'HP',mp:'MP',atk:'ATK',mag:'MAG',def:'DEF',spd:'SPD'};

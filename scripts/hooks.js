@@ -11590,6 +11590,69 @@ const HOOKS = {
 "p": false,
 "s": "art"
 }
+],
+"914": [
+{
+"id": "su_yu_balanced_her_royal_duties_and_her_work_as_a_demon_hunter_without_abandoning_either",
+"d": "Su Yu's parents tell Liechen she returned from every journey to tell them what she had seen and prepare for the next, balanced her royal responsibilities with her demon-hunting work, planned each journey carefully and never lived only as a princess nor gave up her family to become a traveller",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"915": [
+{
+"id": "su_yus_journeys_taught_her_to_protect_the_kingdom_through_its_ordinary_people_before_she_became_queen",
+"d": "The former king and queen tell Liechen that Su Yu knew the roads, villages and people beyond the capital, took their difficulties seriously, suggested better roads, rest stops and protection for remote villages, and was learning what protecting a kingdom meant long before she became queen",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"916": [
+{
+"id": "su_yus_parents_say_she_chose_her_own_roads_and_would_choose_the_person_to_share_her_life",
+"d": "Su Yu's parents tell Liechen that as she grew older she began speaking of the future, that she never believed marriage meant giving up her work, and that they hoped she would find someone who respected her independence; the story of how she knew is left for another afternoon",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"917": [
+{
+"id": "su_yu_rescues_jing_zhaoheng_and_his_guards_from_a_demon_at_the_border_and_seals_it",
+"d": "In a flashback Princess Su Yu leads her travelling group in sealing a demonic beast at the border between Jingchen Kingdom and its neighbour and treats the wounded Jing Zhaoheng and his guards; he learns who she is and is left with a lasting impression",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"918": [
+{
+"id": "jing_zhaoheng_returns_to_jingchen_to_thank_su_yu_and_asks_to_know_her_better_without_revealing_he_is_a_prince",
+"d": "Years after the border rescue the adult Jing Zhaoheng requests an audience in Jingchen to thank Su Yu and asks permission to visit again and know her better; she leaves the door open, not knowing he is a prince of the Jing Empire",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"919": [
+{
+"id": "su_yu_learns_jing_zhaoheng_is_the_prince_she_was_engaged_to_and_chooses_the_marriage_herself",
+"d": "Su Yu falls for the visitor Jing Zhaoheng and learns at a diplomatic gathering that he is the Jing prince to whom she was already engaged; angry that he hid it, she still accepts the marriage as her own choice, because she believes in him and in the peace they can build, and gives him the portrait she had made",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"920": [
+{
+"id": "su_yu_and_jing_zhaoheng_prepare_for_their_wedding_between_jingchen_and_the_neighbouring_kingdom",
+"d": "On the wedding day Su Yu and Jing Zhaoheng dress in red robes while the neighbouring kingdom's delegation arrives; she has not forgotten the truth he concealed but chooses to begin a new life with him, and he intends to earn her trust through the life they build together",
+"t": "event",
+"p": false,
+"s": "art"
+}
 ]
 };
 const HOOK_TITLES = {"1": "The Witch Beneath Eight Moons", "2": "Title to Confirm", "3": "Title to Confirm", "4": "Title to Confirm", "5": "The Crimson Fairy", "6": "Rage", "7": "Title to Confirm", "8": "Title to Confirm", "9": "Title to Confirm", "10": "Title to Confirm", "11": "Title to Confirm", "12": "Title to Confirm", "13": "Title to Confirm", "14": "Title to Confirm", "15": "Title to Confirm", "16": "Title to Confirm", "17": "The Prisoner", "18": "Title to Confirm", "19": "Xiyu's Thoughts", "20": "A Deep Bond", "21": "Warming Up to Him", "22": "Bonded", "23": "Exploring the Ice Temple", "24": "Accepting Fate", "25": "The Frozen Passage", "26": "Teleportation", "27": "Title to Confirm", "28": "Deeply Weakened", "29": "The Price of Love", "30": "Title and Script to Confirm", "31": "The Ritual Chamber", "32": "Embracing Her Feelings", "33": "Rainbow Dream", "34": "Heinous Intent", "35": "Gratification", "36": "Xiao Tian's Memories", "37": "The Duty of a Lesser Male", "38": "Communication", "39": "Return to the Island"};

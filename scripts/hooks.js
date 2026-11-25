@@ -11701,8 +11701,98 @@ const HOOKS = {
 ],
 "926": [
 {
-"id": "demon_beasts_attack_the_wedding_feast_and_a_man_and_a_young_woman_halt_them_with_an_unsettling_presence",
-"d": "At the wedding celebration demon beasts rampage through the crowd until an unnamed bearded man in a black cloak and a young woman with purple eyes in a lilac gown step forward and halt the chaos with an unsettling presence",
+"id": "volume29_complete",
+"d": "Chen Wanyi reads the letter Su Yu left: Su Yu found her younger brother Su Yuan, a wandering vigilante with a daughter Su Qingyun, and Su Liechen is her son; Wanyi understands Liechen is her grandson and dies peacefully that night before she can tell Su Chengjun",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"927": [
+{
+"id": "the_wedding_party_drives_back_the_first_wave_of_demons_and_a_far_larger_demon_arrives",
+"d": "At the wedding night the party fights off a first wave of demon beasts to protect the villagers, Ya'Xing summoning Skyshard and Xiyu casting Moon Flare, until a far larger demon arrives",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"928": [
+{
+"id": "su_yuan_and_his_daughter_qingyun_fight_beside_the_group_and_qingyun_and_liechen_look_like_twins",
+"d": "A bearded man named Su Yuan and his daughter Qingyun join the fight against the enormous demon beside the wedding party, and the companions notice that Liechen and Qingyun look and fight almost identically",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"929": [
+{
+"id": "the_wedding_party_and_su_yuan_and_qingyun_destroy_the_large_demon",
+"d": "The wedding party and Qingyun combine their attacks and destroy the enormous demon, whose form shatters into nothingness",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"930": [
+{
+"id": "su_yuan_and_qingyun_introduce_themselves_and_the_wedding_party_introduces_its_companions",
+"d": "After the battle Su Yuan introduces himself and his daughter Qingyun, Xiyu introduces herself as a Moon Witch and her travelling companions, and they sit down together to talk",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"931": [
+{
+"id": "su_yuan_and_qingyun_suspect_a_lost_branch_of_the_su_clan_links_their_family_to_liechen",
+"d": "Liechen and Qingyun notice they look alike; Su Yuan says old family records hinted at a lost wider branch of the Su clan and Qingyun wonders whether their families connect through it; Liechen says he too has questions about his origins",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"932": [
+{
+"id": "su_yuan_says_the_records_only_suggest_a_distant_su_branch_and_the_group_rests",
+"d": "Su Yuan explains the old family records only suggest the possibility of a distant branch of the Su clan, Xiao Yan and Hoko note that old records are often incomplete, and Xiyu proposes they rest before talking further",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"933": [
+{
+"id": "the_group_decides_to_look_for_clues_to_the_hidden_su_branch_while_travelling_with_su_yuan_and_qingyun",
+"d": "Su Yuan and Qingyun discuss the lost Su branch with the group, speculating it may have changed surname or hidden its bloodline, and the group decides to trace it together while continuing the journey",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"934": [
+{
+"id": "su_yuan_finds_that_the_other_su_branch_under_su_heng_is_the_same_branch_as_su_yu",
+"d": "Rereading an old record Su Yuan finds a brief mention of a secondary Su branch under Su Heng's line, the same branch as Su Yu, which confirms the existence of other descendants outside the main family records; the group resolves to look for more records along their route",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"935": [
+{
+"id": "the_group_decides_to_rest_in_the_town_and_prepare_to_search_the_southern_border_for_the_lost_su_branch",
+"d": "The records place the lost Su branch's old lands near the southern border; since the roads there are unsettled the group decides to rest a few days, restock and plan the route before going",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"936": [
+{
+"id": "the_group_completes_its_preparations_to_travel_south_with_su_yuan_and_qingyun",
+"d": "The group completes its supplies, route, travel documents, talismans and caravan arrangements and prepares to leave for the southern border in two days with Su Yuan and Qingyun",
 "t": "event",
 "p": false,
 "s": "art"

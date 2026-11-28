@@ -11797,6 +11797,114 @@ const HOOKS = {
 "p": false,
 "s": "art"
 }
+],
+"938": [
+{
+"id": "the_group_rests_at_a_riverside_stop_on_the_road_south_and_liechen_calls_his_companions_a_path_he_chose",
+"d": "On the road south the group shares a quiet evening meal at a riverside rest stop; Xiao Yan notes the spirit energy already feels different, and Liechen says travelling with trusted companions is something he never imagined, a path he chooses himself",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"939": [
+{
+"id": "the_group_finds_the_wounded_lanxi_ambushed_on_the_southern_road_and_lets_her_travel_with_them",
+"d": "On the southern road the group finds a woman called Lanxi (兰溪), wounded after an ambush on her way to the southern border, treats her wounds and lets her travel with them until she has recovered",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"940": [
+{
+"id": "lanxi_fights_with_the_su_family_sword_form_and_says_she_learned_it_from_a_travelling_teacher_of_a_noble_house",
+"d": "In a beast attack Lanxi uses a sword form Liechen and Su Yuan recognise as the Su family's rarely known Sword Manual; she says she learned it from a kind, strict travelling teacher from a noble house whose name she cannot recall",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"941": [
+{
+"id": "su_yuan_suspects_lanxi_is_su_yu_when_her_dinner_choices_match_su_yus_favourite_dishes",
+"d": "At dinner Lanxi unknowingly orders Su Yu's favourite dishes and feels an odd warmth; Su Yuan, whose suspicion grows stronger, says nothing and decides to wait for her to find the truth in her own time",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"942": [
+{
+"id": "su_yuan_decides_to_quietly_confirm_whether_lanxi_is_su_yu_without_telling_her",
+"d": "Watching Lanxi practise the Su demon-hunting art with Su Yu's mannerisms, and hearing she feels memories just out of reach, Su Yuan decides to keep observing and confirm his suspicion in his own way without telling her",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"944": [
+{
+"id": "su_yuan_returns_to_jingchen_learns_that_wanyi_has_died_and_says_he_needs_the_truth_about_su_yus_death",
+"d": "Su Yuan, calling Su Chengjun 'Uncle', returns to Jingchen and learns that Wanyi has died peacefully after a long decline; he says there are questions about his cousin Yuyu's death and he needs to know the truth",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"945": [
+{
+"id": "su_yus_coffin_in_the_jingchen_mausoleum_is_empty_and_su_yuan_vows_to_find_out_whether_lanxi_is_su_yu",
+"d": "In Su Yu's mausoleum Su Yuan finds the coffin empty apart from the lining, ceremonial items and her personal pendant, concludes that her death was concealed and that someone took her body, and vows to uncover the truth and whether Lanxi is Su Yu",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"946": [
+{
+"id": "su_yuans_letter_tells_the_group_su_yus_coffin_is_empty_and_her_death_was_not_as_recorded",
+"d": "A letter from Su Yuan reaches the group telling them Wanyi has died and that Su Yu's coffin in the Jingchen mausoleum is empty, so her death was not as recorded; Liechen is deeply unsettled, Lanxi feels an unexplained unease, and Su Yuan stays in Jingchen to investigate",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"947": [
+{
+"id": "liechen_grows_at_ease_with_lanxi_and_wonders_who_she_truly_is",
+"d": "On the road south Liechen feels increasingly at ease with Lanxi and finds her strangely familiar, while she and Qingyun become close friends; the party begins to feel like family, but he wonders who Lanxi truly is",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"948": [
+{
+"id": "lanxi_finds_a_plum_blossom_pendant_she_does_not_remember_packing_and_liechen_begins_to_suspect",
+"d": "Lanxi finds a small plum blossom pendant among her things that she does not remember packing and has the feeling she has held before; Liechen recognises the Su family design and a thread of suspicion begins to form in his mind",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"949": [
+{
+"id": "qingyun_and_lanxi_good_naturedly_compete_to_teach_hoko_herbs_and_routes",
+"d": "Qingyun and Lanxi compete over who will teach Hoko, one with herbs and the other with a safer route, while Liechen watches and Hoko enjoys being the centre of attention",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"950": [
+{
+"id": "hoko_senses_a_sealed_spatial_path_linked_to_luiterra_that_nobody_else_can_sense",
+"d": "On the road toward the western highlands Hoko senses a path sealed away by space itself that may be linked to Luiterra and feels as if it has been waiting for him; the group chooses not to enter it for now, but wonders why only he can sense it",
+"t": "event",
+"p": false,
+"s": "art"
+}
 ]
 };
 const HOOK_TITLES = {"1": "The Witch Beneath Eight Moons", "2": "Title to Confirm", "3": "Title to Confirm", "4": "Title to Confirm", "5": "The Crimson Fairy", "6": "Rage", "7": "Title to Confirm", "8": "Title to Confirm", "9": "Title to Confirm", "10": "Title to Confirm", "11": "Title to Confirm", "12": "Title to Confirm", "13": "Title to Confirm", "14": "Title to Confirm", "15": "Title to Confirm", "16": "Title to Confirm", "17": "The Prisoner", "18": "Title to Confirm", "19": "Xiyu's Thoughts", "20": "A Deep Bond", "21": "Warming Up to Him", "22": "Bonded", "23": "Exploring the Ice Temple", "24": "Accepting Fate", "25": "The Frozen Passage", "26": "Teleportation", "27": "Title to Confirm", "28": "Deeply Weakened", "29": "The Price of Love", "30": "Title and Script to Confirm", "31": "The Ritual Chamber", "32": "Embracing Her Feelings", "33": "Rainbow Dream", "34": "Heinous Intent", "35": "Gratification", "36": "Xiao Tian's Memories", "37": "The Duty of a Lesser Male", "38": "Communication", "39": "Return to the Island"};

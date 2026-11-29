@@ -114,6 +114,7 @@ function hurt(t, d, ignoreShield){
     if(!t.st.bind){ t.st.bind = {d:3}; blog('  '+(B.src && B.src.ally ? first(B.src.id) : 'The party')+' holds '+t.name+' in place: '+first(B.lead)+' will finish this.','good'); }
   }
   t.hp = Math.max(0, t.hp - d);
+  if(t.hp <= 0 && t.ally && t.id === 'suliechen' && !t.curseSaved && G.flags && G.flags.volume30_complete){ t.curseSaved = true; t.hp = 1; blog('  The Su curse in Liechen\'s blood holds him up: he does not fall (once per battle).','good'); }
   if(t.hp <= 0 && t.ally && UNKILLABLE.includes(t.id)){ t.hp = 1; if(!t.deathWarded){ t.deathWarded = true; blog('  '+t.name+' is struck down but cannot fall: the blow is turned aside.','good'); } }   // author: Yun He and Yun Long are unkillable in battle
   if(t.hp>0) checkPhase(t);
   if(t.hp<=0){ t.dead = true; blog(t.name+' falls!','bad'); }

@@ -10600,6 +10600,1347 @@ const HOOKS = {
 "p": false,
 "s": "art"
 }
+],
+"804": [
+{
+"id": "liechen_letter_received_asking_them_to_come_to_songfeng_waystation",
+"d": "Liechen writes from his homeland asking Xiyu and everyone to come to Songfeng Waystation to discuss matters in person; the group decides to go without delay",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"805": [
+{
+"id": "liechen_reunited_with_the_group_at_songfeng_waystation_with_new_cultivation_power",
+"d": "A demon attacks Songfeng Waystation and the group subdues it with Liechen, who has returned with sharper senses, greater strength and a more refined control over spiritual energy after his last trial",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"806": [
+{
+"id": "the_sage_returns_and_the_group_agrees_to_travel_to_jingyao_guo_with_liechen",
+"d": "The Sage who guided them in Lunareth finds them at Songfeng Waystation by following the compass, says fate is converging and that he will discuss the artefact, their cultivation and the trials ahead; Liechen asks them to travel to Jingyào Guó with him and the Sage joins the journey",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"807": [
+{
+"id": "southern_route_chosen_and_word_sent_to_yilong_and_the_muxue_base",
+"d": "The group chooses the safer southern route to Jingyào Guó, divides the preparations, sends word to the others in Yilong and leaves instructions at the Muxue base",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"808": [
+{
+"id": "liechen_is_learning_the_limits_of_his_new_perception_on_the_southern_road",
+"d": "On the southern road Liechen says his new abilities let him perceive flows, traces, people, places and hidden formations more clearly but with greater responsibility; the Sage counsels him as he nears a past he chose to leave behind",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"809": [
+{
+"id": "the_sage_teaches_the_five_stages_of_cultivation_and_gives_each_companion_a_direction",
+"d": "The Sage teaches that cultivation proceeds through sensing, gathering, refining, circulating and strengthening, that there is no single right way, and sets out a direction for each of the nine companions",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"810": [
+{
+"id": "the_group_completes_its_first_cultivation_exercise_and_each_finds_a_different_flow",
+"d": "The group sense, gather and circulate spiritual energy for the first time; each experiences the flow differently according to their foundation; the Sage tells them to practise daily",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"811": [
+{
+"id": "the_group_makes_its_first_contact_with_the_spiritual_current",
+"d": "Each companion makes a first, small contact with the spiritual current under the Sage's guidance; Xiao Tian cannot interact directly and records the formation instead",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"812": [
+{
+"id": "the_sage_teaches_that_resistance_is_the_foundation_responding_and_to_work_with_it",
+"d": "The second lesson teaches the group to guide and stabilise the flow instead of forcing it; the Sage says the resistance they feel is their foundation responding and they should work with it, not against it",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"813": [
+{
+"id": "xiyus_celestial_lunar_flow_and_cangyuans_forbidden_threads_found_to_be_complementary",
+"d": "The Sage teaches that different foundations complement rather than oppose; the celestial and lunar flow gives stability and clarity and the forbidden threads depth, control and adaptation, so Xiyu and Cangyuan can build one balanced, enduring foundation together",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"814": [
+{
+"id": "the_threads_record_experience_and_resonance_and_xiyu_and_cangyuans_threads_intertwine_more_naturally",
+"d": "The Sage teaches that spiritual threads record experience, resonance and change; Xiyu's celestial and lunar lines are clearer and Cangyuan's forbidden threads no longer turbulent, intertwining with hers; faint traces of the Gu artefact's resonance appear in one companion's threads",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"815": [
+{
+"id": "xiyu_and_cangyuan_guide_the_spiritual_current_together_with_a_rare_compatibility",
+"d": "Paired up, Xiyu and Cangyuan find that guiding the current together makes it smoother and more complete than alone; the Sage calls it a rare compatibility that may lead them to a true breakthrough sooner than the others",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"816": [
+{
+"id": "xiao_tian_cannot_cultivate_directly_and_resolves_to_seek_a_path_of_his_own",
+"d": "Xiao Tian can read and predict the spiritual current but cannot guide it himself; the Sage says his foundation may not suit direct cultivation but what he understands may open another path; he resolves to find his own",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"817": [
+{
+"id": "the_sage_names_the_natural_resonance_between_xiyus_and_cangyuans_foundations",
+"d": "The Sage explains that Xiyu's celestial elemental foundation and Cangyuan's spiritual weaving correspond with a natural resonance rare even among cultivators, enhancing stability and control and possibly letting them break through earlier than the others",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"818": [
+{
+"id": "xiyu_and_cangyuan_stand_at_the_threshold_of_the_first_boundary",
+"d": "Xiyu's foundation has stabilised and Cangyuan's threads flow in a controlled pattern; the Sage says they stand at the threshold of the first boundary and should let their energies settle rather than force a breakthrough",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"819": [
+{
+"id": "xiyu_and_cangyuan_cross_the_first_boundary_together",
+"d": "Under an autumn moon Xiyu and Cangyuan cross the first cultivation boundary together: her celestial foundation steadies, his forbidden spirit-weaver threads align into a controlled flow, their senses broaden and the resonance between them deepens",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"820": [
+{
+"id": "xiyu_and_cangyuan_return_changed_and_xiao_tian_feels_his_path_is_behind_theirs",
+"d": "After crossing the first boundary Xiyu and Cangyuan return visibly changed and the Sage says it is a foundation, not an end; Xiao Tian quietly admits his own path is behind theirs and Xiyu tells him everyone has their own pace",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"821": [
+{
+"id": "xiao_tian_has_a_martial_foundation_and_will_seek_a_martial_cultivation_path",
+"d": "In the first practical trial Xiao Tian cannot circulate the current through his foundation; the Sage says his foundation is that of a martial fighter, strong, solid, active and direct, and that cultivation should strengthen it rather than replace it; Xiao Tian resolves to find that martial path",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"822": [
+{
+"id": "qiumins_cultivation_is_a_scholars_path_of_insight",
+"d": "Guided by the Sage, Qiumin finds that her cultivation is a path of insight built on study, observation and analysis rather than raw power: she senses the flow, imbalances and resonance within the formation and notices details the others missed",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"823": [
+{
+"id": "yaxings_cultivation_is_the_way_of_the_adaptive_blade",
+"d": "The Sage names Ya'Xing's path the adaptive blade: cultivation that refines his awareness, endurance and responsiveness and lets spiritual energy flow with his movements, without abandoning his martial core",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"824": [
+{
+"id": "zhileis_cultivation_is_the_resonance_adept_path_with_the_harmonic_ward_and_construct_disruption",
+"d": "Zhilei trains her hearing and the Moon-Echo Bell, learns the Harmonic Ward, a layered resonance field protecting her allies, and learns to use sound frequencies to weaken and disrupt spiritual constructs; the Sage says her path is that of one who listens, connects and supports",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"825": [
+{
+"id": "xiao_yans_cultivation_is_the_wayfinders_senses",
+"d": "The Sage teaches Xiao Yan the wayfinder's path: heightened perception of sound, movement and terrain, instinctive movement, and reading traces such as tracks, disturbed soil and residual spiritual energy that reveal threats, movements or hidden traps",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"826": [
+{
+"id": "hokos_cultivation_is_the_travellers_resilience_a_steady_vitality_forged_by_his_journeys",
+"d": "The Sage teaches Hoko that his many journeys already forged his cultivation: endurance, adaptation to harsh environments and traveller's instincts, with a steady, resilient flow of balanced vitality that lets him recover quickly",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"827": [
+{
+"id": "the_group_learns_to_weave_its_different_cultivation_paths_into_one_supporting_formation",
+"d": "The Sage teaches the eight companions to weave their different paths into one supporting formation where each strength fills the others' limits, with set roles for each: elemental control and debuffing, spirit weaving, flexibility, control and sealing, analysis, resonance and relics, wayfinding, endurance",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"828": [
+{
+"id": "the_focused_cultivation_training_ends_and_the_group_sets_out_as_one",
+"d": "The Sage ends the group's focused training: each has strengthened their foundation and refined their path and they have learnt to weave their strengths together; cultivation continues through real journeys, and the group must now meet the road ahead as one",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"829": [
+{
+"id": "the_group_drives_back_a_pack_of_corrupted_spirit_beasts_in_its_first_real_trial",
+"d": "A few days after training the group meets a pack of corrupted spirit beasts in a valley with a spiritual disturbance and drives it back with a coordinated formation; the Sage says the trial tested how well they stand together",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"830": [
+{
+"id": "the_group_defeats_a_corrupted_alpha_beast_with_its_first_coordinated_strike",
+"d": "At dusk a larger pack of corrupted spirit beasts led by a mutated alpha returns; the group fights as a formation for the first time in a real battle and a single coordinated strike breaks the alpha's corruption and its control of the pack",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"831": [
+{
+"id": "xiao_tian_feels_he_has_a_place_in_the_group_though_his_cultivation_path_is_still_unknown",
+"d": "After the battle Xiao Tian feels behind in cultivation; the Sage and his companions tell him his martial foundation is a different starting point and the group relies on his judgement, and he finds a quiet sense of belonging while his path remains unknown",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"832": [
+{
+"id": "xiao_tian_names_his_cultivation_bottleneck_and_the_sage_promises_to_help_him_find_a_suited_path",
+"d": "Xiao Tian admits he has reached a cultivation bottleneck again and wonders whether he is unsuited to a higher level; his companions reassure him and the Sage says a bottleneck often marks the edge of a new path and promises to help him explore one better suited to him, step by step",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"833": [
+{
+"id": "the_sage_proposes_the_martial_formation_foundation_for_xiao_tian",
+"d": "The Sage tells Xiao Tian he was trying to fit a path never designed for him and proposes the Martial-Formation Foundation, integrating martial techniques with formation craft, spatial control and the flow of battle energy; he feels the flow of a path that belongs to him",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"834": [
+{
+"id": "xiao_tian_builds_his_martial_formation_foundation_layer_by_layer",
+"d": "Xiao Tian practises the Martial-Formation Foundation, failing at the third transition and learning from it; over several days his rhythm, formation and control of spiritual energy improve, a small step but one in which his path begins to take shape",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"835": [
+{
+"id": "xiao_tian_establishes_the_martial_formation_foundation_as_his_own_cultivation_path",
+"d": "Xiao Tian settles on the Martial-Formation Foundation as his own path, combining martial skill, formation craft and spiritual energy; the Sage says it will grow more slowly but give exceptional control, strategy and battlefield adaptability",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"836": [
+{
+"id": "volume26_complete",
+"d": "The group finishes its cultivation training under the Sage and sets out along the river route across the eastern passes toward Jingyáo Guó, Liechen's homeland, within ten days",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"837": [
+{
+"id": "liechen_meets_shangguan_yuelan_again_at_a_pavilion_outside_the_capital",
+"d": "Liechen, staying quietly outside Jingyáo's capital and not announcing his return to the royal household, is found by Shangguan Yuelan, who heard of him through her network; he will not stay in the capital and they go to dinner with no promises made",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"838": [
+{
+"id": "liechen_and_yuelan_spend_a_night_together_at_an_inn_outside_the_capital_with_no_promises",
+"d": "Liechen and Shangguan Yuelan spend the night together at an inn outside Jingyáo's capital after years apart; no promises or decisions, and she tells him he must face the people he has been avoiding",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"839": [
+{
+"id": "liechen_rejoins_the_group_and_the_sage_resumes_his_individual_cultivation_lessons",
+"d": "The group, with the Sage, finds Liechen at an inn with Shangguan Yuelan; he apologises for vanishing, rejoins them, and the Sage says his individual cultivation lessons will resume since his progress has stagnated; Yuelan returns to her affairs in Shangguan",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"840": [
+{
+"id": "liechen_finds_the_beginning_of_a_hunters_cultivation_path_sensing_energy_while_moving",
+"d": "The Sage has Liechen demonstrate how he hunts and teaches him to sense spiritual energy while moving, letting his awareness follow his breathing, footsteps and weapon; for an instant something brushes his senses and the Sage says he has found the beginning of his path",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"841": [
+{
+"id": "liechen_and_yuelan_part_as_old_friends_at_the_shangguan_estate_with_no_promises_and_no_goodbyes",
+"d": "Liechen returns books to Shangguan Yuelan at her estate; they remember their younger days, agree that each followed their own path, and call it a proper catch-up between old friends with no promises and no goodbyes",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"842": [
+{
+"id": "the_group_leaves_the_shangguan_estate_for_jingyao_and_yuelan_stays_behind",
+"d": "After several days at the Shangguan estate the group sets out for Jingyáo's capital; Yuelan stays to settle her own matters, Liechen says he will make his own decisions this time, and the Sage warns that Jingyáo is a place where many powers intersect",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"843": [
+{
+"id": "the_group_reaches_the_royal_capital_of_jingyao_and_liechen_is_recognised_as_the_eldest_prince_jing_ruichen",
+"d": "The group reaches the royal capital of Jingyáo Guó; gate guards recognise Liechen as the Eldest Prince, whose name here is Jing Ruichen; Qiumin guides them through the city and he promises to delay the palace only until tomorrow",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"844": [
+{
+"id": "word_of_the_eldest_prince_jing_ruichens_return_reaches_the_palace_and_the_court_calls_on_him",
+"d": "News of Liechen's return as the Eldest Prince Jing Ruichen reaches the palace before nightfall and visitors call on him, including an older court official, a distant relative and two nobles he once shared the palace halls with; he is expected at the palace tomorrow",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"845": [
+{
+"id": "liechen_visits_his_cousin_yuelan_who_manages_the_shangguan_household_affairs",
+"d": "Liechen visits the Shangguan estate and his cousin Yuelan, who now manages many of the household affairs of the Shangguan family; both say they chose their own roads and she offers help in Jingyáo if he sends word",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"846": [
+{
+"id": "liechen_finds_his_mothers_records_as_a_demon_hunter_preserved_by_the_late_king",
+"d": "In his mother's memorial hall Liechen is shown the records the late king ordered preserved, which show his mother was a demon hunter as well as a gracious queen; he will read the rest at his own pace",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"847": [
+{
+"id": "liechen_tells_the_court_he_remains_a_hunter_and_will_not_abandon_his_path_to_meet_expectations",
+"d": "At a private reception Liechen is asked to take on more responsibilities in the palace; he says he will keep hunting dangerous creatures and respect the palace without belonging to it entirely: a prince by birth, a hunter by choice",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"848": [
+{
+"id": "liechen_settles_the_dispute_over_the_unwarded_drainage_channel_and_orders_relief",
+"d": "Asked by the palace to settle a dispute between a settlement and the royal patrol after spirit-beast attacks, Liechen finds the beasts used an old drainage channel the wards never covered and the inspection route was incomplete; he orders it inspected and protected and that relief be reviewed",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"849": [
+{
+"id": "liechen_senses_spiritual_energy_through_awareness_while_moving_under_the_sages_guidance",
+"d": "In a courtyard the Sage has Liechen notice his surroundings while moving, then with his eyes closed, and then attend to the spiritual energy around him: he senses sunlight, the energy in the trees and the Sage's presence; the Sage says his path need not resemble the others' and will build on his hunter's abilities",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"850": [
+{
+"id": "liechen_comes_to_understand_his_mothers_mercy_as_the_courage_of_a_ruler",
+"d": "Liechen asks the Sage whether his mother's mercy to a demon that later killed her was wrong; the Sage says mercy is a choice born of compassion that must be held with responsibility and judgement, and Liechen comes to see her as human rather than foolish",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"851": [
+{
+"id": "liechen_tells_yuelan_he_still_loves_her_and_may_not_age_normally_after_the_artifact_and_they_choose_their_own_paths",
+"d": "Liechen tells Yuelan he never stopped loving her, that after the artifact he may not grow old as other people do, and that he will not ask her to follow him; she is the Shangguan household's only heir and neither asks the other to give up their path",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"852": [
+{
+"id": "qiumin_and_yaxing_find_the_patrol_signal_sequence_inconsistent_and_a_messenger_reassigned",
+"d": "Qiumin and Ya'Xing find that the official report and three witness accounts disagree on when a signal was raised and the patrol responded, and that the messenger named in the delivery register was reassigned the following week; they need evidence before deciding whether it was deliberate",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"853": [
+{
+"id": "liechen_perceives_a_faint_disturbance_before_it_reaches_him_a_small_cultivation_breakthrough",
+"d": "In the palace courtyard the Sage has Liechen perceive without reacting; on his second attempt he senses a faint disturbance before it reaches the stone beneath his feet, a small breakthrough; Xiyu and Cangyuan watch and the lessons start to become part of the path he chose",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"854": [
+{
+"id": "liechen_survives_the_welcome_banquet_and_promises_nothing_before_hearing_his_family",
+"d": "At the welcome banquet the nobles press Liechen to resume his old responsibilities and say whether he will stay; he says returning home and resuming every responsibility are not the same thing and promises nothing before hearing what his family has to say",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"855": [
+{
+"id": "liechen_tells_the_court_he_will_honour_his_mothers_stand_but_cannot_promise_to_stay_within_the_walls",
+"d": "Pressed by the court to reclaim his family's responsibilities, Liechen says his mother protected people because their lives mattered and that he cannot promise to stay within the walls while they still need help; he intends to honour what she stood for and Yuelan supports him",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"856": [
+{
+"id": "an_old_servant_of_the_queen_gives_liechen_a_record_of_her_last_conversation_before_her_final_hunt",
+"d": "An elderly gentleman who served Liechen's mother tells him she never regretted her mercy, that she understood the risks but that refusing every possibility of redemption would make the world crueler, and gives him a record of a conversation with her shortly before her last journey, which Liechen has not yet read",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"857": [
+{
+"id": "liechen_reads_his_mothers_recorded_conversation_that_protecting_people_was_never_the_duty_of_one_person",
+"d": "Liechen reads the account his mother's retainer kept of a conversation before her last journey, in which she said responsibility must not become an excuse not to care and that protecting people was never the duty of one person; Hoko and Xiao Tian talk it over with him",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"858": [
+{
+"id": "liechen_and_xiao_yan_study_the_royal_maps_and_he_begins_to_think_returning_need_not_mean_staying",
+"d": "In the royal map room Liechen and Xiao Yan examine the abandoned northern routes; he says the court expects him to take up his family's responsibilities, and Xiao Yan tells him a scout protects a settlement by travelling beyond its walls and that returning does not have to mean staying",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"859": [
+{
+"id": "liechen_and_xiao_yan_find_an_unrecorded_waymarker_on_an_old_northern_route_and_signs_of_a_spirit_beast",
+"d": "Outside the capital Liechen and Xiao Yan inspect an abandoned patrol route, find disturbed soil suggesting a large, possibly injured spirit beast, and a carved waymarker that is not on the royal map and marks an old secondary route north",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"860": [
+{
+"id": "hoko_recognises_the_waymarker_design_and_the_group_finds_an_older_non_royal_marking_at_a_roadside_shelter",
+"d": "Hoko thinks the carved waymarker resembles a mark from his earlier travels outside Jingyao Guó; at the ruined roadside shelter on the old northern route they find an older matching mark that is not a royal patrol insignia, suggesting travellers used the road before the royal maps were drawn",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"861": [
+{
+"id": "the_group_spends_a_day_in_the_capitals_market_and_liechen_remembers_good_things_about_home",
+"d": "Qiumin invites the group to the capital's market and Liechen guides them, remembering the teahouse his mother used to visit; he tells her not all his memories of home are unpleasant, and for one afternoon he has no questions to answer",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"862": [
+{
+"id": "ya_xing_tells_liechen_that_honouring_his_mother_does_not_require_becoming_exactly_who_she_was",
+"d": "Liechen and Ya'Xing talk in a courtyard about the lives they might have had; Ya'Xing says one can decide who to become and that honouring someone does not require becoming exactly who they were, and Qiumin brings tea and calls them to the garden",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"863": [
+{
+"id": "liechen_learns_to_fight_as_part_of_a_formation_by_extending_his_awareness_beyond_the_immediate_threat",
+"d": "In a group exercise Cangyuan sets up protected markers; Liechen fails the first time by watching only the nearest movement, then on the second extends his awareness to his companions and the spiritual disturbance of the markers and coordinates with Ya'Xing so the formation holds",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"864": [
+{
+"id": "xiyu_tells_liechen_he_can_honour_his_mother_without_becoming_a_copy_of_her_and_the_choice_is_his",
+"d": "In the palace garden Xiyu tells Liechen that honouring his mother does not mean becoming a copy of her, that responsibility includes deciding what he can genuinely give, and that strength is having the courage to make his own decisions; he has not decided his future in Jingyao Guó but sees the choice is his",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"865": [
+{
+"id": "liechen_reads_the_royal_archives_and_decides_the_most_meaningful_legacy_is_the_freedom_to_choose_what_comes_next",
+"d": "In the royal archives Liechen reads records in which his mother appears attending to the people who rebuilt rather than only the decrees, and tells Xiao Tian that knowing where he came from does not tell him what he should become; he asks which parts of her legacy he wants to carry forward",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"866": [
+{
+"id": "liechen_tells_the_group_he_came_seeking_answers_and_found_companions_and_they_prepare_to_leave_jingyao_guo",
+"d": "At a pavilion gathering Liechen tells his companions he came back seeking answers about the past and found people who challenge, support and see him as he is now; Xiao Yan says supplies and route should soon be settled and the next leg of the journey will be harder",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"867": [
+{
+"id": "liechen_confides_in_cangyuan_that_he_no_longer_ages_and_is_urged_not_to_decide_for_yuelan",
+"d": "Liechen tells Cangyuan that since the artifact his body no longer ages as it should and that he cannot ask Yuelan to bind her life to someone who may never grow old beside her; Cangyuan tells him deciding for her is a kindness only in name and urges him to think about what he would regret if he left without asking",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"868": [
+{
+"id": "yuelan_understands_that_liechen_has_changed_will_not_stop_him_and_may_be_carrying_his_child",
+"d": "Yuelan sees that Liechen no longer changes and has grown silent but never doubts that he cares for her; they spend a night together and she decides not to stop him if he leaves, placing a hand over her abdomen and thinking she should tell him soon, a hint that she may be expecting a child",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"869": [
+{
+"id": "liechen_decides_to_leave_jingyao_guo_and_stay_away_so_that_yuelan_may_have_the_future_she_deserves",
+"d": "Liechen tells Ya'Xing he will leave with the group and spends one last night with Yuelan, then makes his preparations before dawn, intending to stay away so that she may have the future she deserves",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"870": [
+{
+"id": "volume27_complete",
+"d": "Liechen leaves Yuelan before dawn after a last night together, believing he is sparing her a future she never chose; she wakes to find him gone, her hand over her abdomen, with something she has not told him",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"871": [
+{
+"id": "xiyu_and_cangyuan_agree_to_marry_one_day_at_a_lake_camp",
+"d": "At a quiet lake camp Xiyu asks Cangyuan whether he wants to marry her and he says yes; they agree there is no need to rush and that they still have matters to see through, but it is a future they both want",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"872": [
+{
+"id": "dongyue_writes_to_qiumin_that_yilong_is_peaceful_and_their_mother_asks_after_her",
+"d": "A letter from Dongyue tells Qiumin that Yilong is peaceful, that their mother has asked after her and wants word sent home, and that Xining sends her greetings; Qiumin and Ya'Xing write back together",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"873": [
+{
+"id": "qiumin_and_yaxing_are_a_couple_and_xiao_tian_keeps_their_secret",
+"d": "Xiao Tian stumbles on Qiumin and Ya'Xing kissing and promises to say nothing; that night they share an intimate evening in their room and Ya'Xing begins to think about asking Qiumin to marry him",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"874": [
+{
+"id": "xiao_yan_tells_zhilei_he_was_the_only_keeper_left_alive_and_zhilei_begins_to_like_him",
+"d": "Xiao Yan tells Zhilei he has no memory of his family and was alone in the Unknown World, the only one of his kind left alive, surviving on Keeper instincts; Zhilei shares her own lost past and begins to like him",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"875": [
+{
+"id": "liechen_is_back_with_the_group_and_watches_his_companions_build_their_futures",
+"d": "At a roadside rest Xiyu and Cangyuan plan their ceremony, Qiumin and Ya'Xing and Zhilei and Xiao Yan are close, and Liechen, back with the group, watches them without bitterness and sees that his own new path is not a lonely one",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"876": [
+{
+"id": "xiao_yan_guides_the_group_across_a_broken_bridge_and_liechen_walks_among_his_friends",
+"d": "On the road the group finds old tracks that are not a spirit beast and crosses a broken wooden bridge one at a time under Xiao Yan's guidance with Liechen checking the supports; Liechen finds himself walking beside his companions and no longer alone",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"877": [
+{
+"id": "the_sage_points_the_group_to_an_old_settlement_beyond_the_ridge_and_liechen_finds_warmth_in_the_present",
+"d": "At the campsite the Sage tells the group of an old settlement beyond the next ridge and Xiao Yan and Liechen will check the approach; Xiyu prefers a simple wedding, and Liechen, remembering the kingdom and the home he once imagined, finds the life he is living has its own warmth",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"878": [
+{
+"id": "the_group_finds_an_abandoned_settlement_with_an_old_formation_that_hid_it_from_spirit_beasts",
+"d": "Beyond a ridge the group finds an abandoned settlement with faded local records and an old protective formation, mostly dissipated, that once hid it from wandering spirit beasts; there are no fresh trails and they rest there, keeping watch",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"879": [
+{
+"id": "yaxing_asks_xiyu_and_cangyuan_to_help_him_propose_to_qiumin_with_a_sky_of_lights_and_they_plan_a_double_wedding",
+"d": "Ya'Xing asks Xiyu and Cangyuan to help him propose to Qiumin; they tell him they will also marry and suggest a double wedding, and plan elemental fireworks shaped into her name 秋敏",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"880": [
+{
+"id": "the_sky_display_of_qiumins_name_is_prepared_in_secret",
+"d": "Ya'Xing, Xiyu and Cangyuan prepare a display of elemental lights shaped into the characters 秋敏 in a clearing while Qiumin is absorbed in the records; she does not suspect anything and Xiyu tells him the most important words must come from his own heart",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"881": [
+{
+"id": "yaxing_proposes_to_qiumin_under_a_sky_of_lights_and_she_says_yes",
+"d": "Beneath a sky of golden lights shaped into her name, Ya'Xing asks Qiumin to marry him and she says yes; Xiyu and Cangyuan watch from the trees",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"882": [
+{
+"id": "the_group_plans_a_double_wedding_at_the_shrine_of_everlasting_vows_in_liechens_mothers_kingdom",
+"d": "Ya'Xing and Qiumin announce their engagement and agree with Xiyu and Cangyuan to share one celebration; Liechen suggests the Shrine of Everlasting Vows (永誓祠) in his mother's kingdom, where he wants to learn more about her past, and the journey toward it begins",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"883": [
+{
+"id": "the_group_sets_out_for_liechens_mothers_kingdom_to_visit_the_shrine_and_learn_who_she_was",
+"d": "The group sets out for the kingdom of Liechen's mother, where the Shrine of Everlasting Vows stands; Liechen, who has not returned for a long time, wants to learn who his mother was before she was a mother and a queen, and the others will go with him",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"884": [
+{
+"id": "liechen_tells_the_sage_he_wants_to_understand_the_life_his_mother_lived_before_he_was_born",
+"d": "On the mountain road toward his mother's kingdom Liechen tells the Sage he remembers her only as a child does, never having asked about the journeys she took before he was born, and says he wants to understand that life; Xiyu tells him he does not have to discover everything at once",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"885": [
+{
+"id": "liechen_finds_his_mothers_royal_emblem_in_a_riverside_settlement_and_hears_the_queen_stayed_at_a_rest_house_nearby",
+"d": "In a riverside settlement an old shopkeeper tells Liechen that the crescent-moon-and-flowers emblem is an old royal symbol from his mother's kingdom and that a queen once travelled these regions, visiting villages and staying at a rest house now marked by a stone beneath an old tree",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"886": [
+{
+"id": "the_group_finds_the_old_rest_house_marker_with_the_queens_emblem_and_learns_she_once_walked_these_roads",
+"d": "On the northern river path the group finds the stone marker and foundations of the old rest house with the crescent-moon emblem and an inscription about shelter given to travellers; it does not name the queen but shows she once walked these roads as Liechen is walking them now",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"887": [
+{
+"id": "an_old_villager_tells_liechen_his_mother_once_investigated_a_danger_on_the_mountain_road_and_refused_a_reward",
+"d": "An old man tells Liechen that his father remembered a woman of the royal household arriving with few attendants during a time when travellers vanished on the mountain road, investigating herself, ending the danger, refusing a reward and asking only that the road stay safe; nobody remembered her name or what the danger was",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"888": [
+{
+"id": "the_group_finds_warning_markers_and_a_scarred_rock_on_the_old_mountain_road_that_may_be_the_danger_liechens_mother_investigated",
+"d": "On the old mountain road the group finds warning markers with the queen's emblem, a rock scarred by what may have been a spiritual disturbance, and a ruined stone platform with an inscription about repairs after a dangerous incident; the Sage warns the traces cannot say what the creature was",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"889": [
+{
+"id": "a_village_ledger_confirms_liechens_mother_entered_the_mountain_pass_herself_as_someone_experienced_in_supernatural_threats",
+"d": "A village family's old ledger records that a woman bearing the royal emblem, experienced in confronting supernatural threats, entered the dangerous mountain pass herself and ended the danger, refusing payment; Liechen recognises his mother",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"890": [
+{
+"id": "the_group_finds_the_layered_seal_liechens_mother_left_at_the_mountain_pass_linked_to_the_spirit_veins",
+"d": "At the mountain pass the group finds the protective formation Liechen's mother strengthened after subduing the spirit beast, a layered, long-term barrier linked to the mountain's natural spirit veins, built so that others would not face the same danger again",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"891": [
+{
+"id": "a_hidden_register_of_the_people_who_accompanied_liechens_mother_on_her_journeys_is_found",
+"d": "Qiumin finds that the mountain-pass record says the queen did not act alone, and Xiao Yan finds a hidden book with her emblem that records the people who accompanied the royal traveller; Liechen wonders who they were",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"892": [
+{
+"id": "the_register_shows_the_queens_companions_were_a_formation_scholar_and_a_physician_among_others_and_she_valued_each_for_what_they_knew",
+"d": "The surviving entries of the companion register describe, among others, someone who studied formations and spiritual disturbances and a travelling physician; a note says the queen never allowed rank to decide whose advice she heard and valued each companion for what they knew and were willing to give; names and fates remain unknown",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"893": [
+{
+"id": "liechen_finds_a_portrait_and_account_of_his_mother_as_an_independent_young_woman_who_travelled_before_she_became_queen",
+"d": "A preserved royal account kept separately from the road records shows Liechen a portrait of his mother as a young woman and describes her as independent, observant and unwilling to stay uninvolved when people needed help, travelling beyond the palace even without the full ceremonial escort",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"894": [
+{
+"id": "the_account_names_a_remote_settlement_beyond_the_northern_mountains_the_queen_visited_after_the_mountain_pass",
+"d": "The royal account tells the group that Liechen's mother travelled to a remote settlement beyond the northern mountain range after the mountain-pass incident, and the group decides to follow the old road there and see whether anyone remembers her",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"895": [
+{
+"id": "the_group_sets_out_on_the_old_northern_road_beyond_the_mountains_with_the_queens_papers",
+"d": "The group leaves the riverside settlement on the old northern road beyond the mountain range, with Liechen carrying the papers and portrait the settlement gave him; he wants to know the rest of his mother's story",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"896": [
+{
+"id": "the_two_couples_make_their_private_vows_at_the_shrine_of_everlasting_vows_in_jingchen_kingdom",
+"d": "In Jingchen Kingdom Xiyu and Cangyuan and Qiumin and Ya'Xing offer incense and make their private vows at the Shrine of Everlasting Vows and tie four red ribbons on the wishing tree; Liechen looks to the hills beyond, wondering what remains of his mother's life",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"897": [
+{
+"id": "the_group_rests_after_the_vows_and_liechen_decides_to_look_for_those_who_remember_his_mother_before_she_was_queen",
+"d": "After the shrine the group rests in a garden: Xiyu and Cangyuan and Qiumin and Ya'Xing agree to learn together, Zhilei wonders about a future relationship while Xiao Yan quietly wonders about someone choosing to walk beside him, and Liechen wants to find people who remember his mother before she became queen",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"898": [
+{
+"id": "the_group_decides_to_travel_to_jingchen_kingdom_to_see_liechens_mothers_former_palace",
+"d": "At the inn the group jokes about the two weddings, makes no plans yet, and agrees to go to Jingchen Kingdom to visit Liechen's mother's former palace before deciding their next destination",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"899": [
+{
+"id": "liechen_prepares_to_present_himself_to_his_grandparents_in_jingchen_as_the_son_of_su_yuan_with_his_mothers_jade_pendant",
+"d": "On the river road to Jingchen Kingdom Liechen, carrying his mother's white-jade crescent-moon pendant, has prepared to enter his grandparents' household not as a prince but as the son of Su Yuan, his mother Su Yu's cousin; Zhilei quietly watches Xiao Yan and is content to walk the same road",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"900": [
+{
+"id": "liechen_asks_the_former_king_and_queen_of_jingchen_for_an_audience_as_a_student_of_su_yu",
+"d": "In Jingchen's capital Liechen plans how to present himself, goes to his mother's former residence the next morning as Su Liechen, a former student of Lady Su Yu, and the former king and queen agree to receive him",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"901": [
+{
+"id": "the_former_king_and_queen_of_jingchen_recognise_su_yus_pendant_and_receive_liechen_as_her_student",
+"d": "Liechen, introduced as Su Liechen, a student of Princess Su Yu, shows the former king Su Chengjun and queen Chen Wanyi of Jingchen the crescent-moon jade pendant; the queen recognises it as their daughter's and they invite him to sit and ask what kind of teacher she was",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"902": [
+{
+"id": "liechen_introduces_his_companions_to_his_grandparents_and_they_are_welcomed_to_stay_at_the_residence",
+"d": "Liechen presents his eight companions and the Sage to the retired king and queen of Jingchen, who welcome them and tell them to treat the residence as their home during their stay",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"903": [
+{
+"id": "liechen_is_accepted_by_the_jingchen_royal_family_as_su_yuans_son_and_a_nephew_of_su_yu",
+"d": "The former king and queen of Jingchen recognise the Su family sealing art in Liechen's practice and he tells them he is Su Yuan's son, Su Yu's nephew, which they accept without suspecting he is her son",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"904": [
+{
+"id": "liechen_learns_the_three_principles_of_the_jingchen_royal_hunters_and_that_his_own_techniques_follow_them",
+"d": "The former king and queen of Jingchen show the group the royal training grounds and teach the three principles of the royal hunters: observation, restraint and protection; Liechen finds his own techniques, including Subdue, Not Slay, follow the same tradition his mother Su Yu inherited",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"905": [
+{
+"id": "the_jingchen_archives_confirm_su_yu_hunted_demons_before_her_royal_duties",
+"d": "In Jingchen's royal archive of demon-hunter records Liechen finds entries showing his mother Su Yu took part in investigations and a patrol (Qingshan, a rampaging spirit beast, Duanlu Gorge) before assuming her royal responsibilities, and the king and queen say she was never content to stay within the palace",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"906": [
+{
+"id": "the_jingchen_hunters_teach_that_tracking_depends_on_judgement_and_on_relying_on_others",
+"d": "At the royal training grounds Su Chengjun teaches that tracking is tied to judgement and that no hunter can observe every detail or hold all the expertise alone; Liechen and the companions describe how their different roles complement one another",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"907": [
+{
+"id": "liechen_finds_su_yus_entry_in_the_jingchen_hunters_register_crediting_a_multi_specialist_team",
+"d": "In the Hunters' Register, organised by individual hunters and their specialisations, Liechen finds his mother's entry listing a riverside investigation, support in sealing an anomalous formation and a joint operation with a multi-specialist team, with credit shared among several hunters",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"908": [
+{
+"id": "the_group_sees_a_jingchen_hunters_protective_formation_and_learns_how_its_maintenance_was_shared_between_specialists",
+"d": "Su Chengjun shows the group an old protective formation beneath a mountain passage whose stone anchors follow the spiritual flow and which was maintained by trackers, formation specialists, sealers and protectors working together so that travellers never had to know it was there",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"909": [
+{
+"id": "liechen_finds_su_yus_unfinished_report_on_an_unfamiliar_presence_on_the_western_mountain_route",
+"d": "In the royal archive Liechen finds his mother's Investigation Report on a spiritual disturbance and an unfamiliar presence along the Western Mountain Route, led by her with the Route Patrol Unit; the last entry stops mid-investigation and the Sage says the investigation did not end there",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"910": [
+{
+"id": "the_maintenance_register_names_su_yus_team_lu_heng_wei_qifeng_and_shen_miao_on_the_western_mountain_route",
+"d": "A smaller archive room holds the Western Mountain Route maintenance register, which names Su Yu's team (the tracker Lu Heng, the formation specialist Wei Qifeng and the sealer Shen Miao) and concludes that the route was made stable and safe; Liechen sees his mother's journey involved a larger group than her report showed",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"911": [
+{
+"id": "liechen_visits_su_yus_preserved_rooms_in_zhaohua_palace_and_hears_of_her_quiet_ordinary_life",
+"d": "The former king and queen of Jingchen show Liechen the rooms where Su Yu lived, preserved in Zhaohua Palace, and tell him how she read by the window, forgot her tea, asked too many questions, wandered beyond the palace and always came home when she could",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"912": [
+{
+"id": "su_yu_studied_the_royal_arts_to_understand_whom_they_were_meant_to_protect",
+"d": "Su Yu's parents tell Liechen she was never content to learn only from her tutors, wanted first to understand how the kingdom was protected, studied the family techniques with the hunter's practical disciplines, and wanted to know what the techniques were for and whom they protected",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"913": [
+{
+"id": "su_yus_parents_let_her_take_the_road_as_her_judgement_grew_and_liechen_sees_her_courage_began_in_the_wish_to_see_the_world",
+"d": "Su Chengjun and Wanyi tell Liechen they let Su Yu travel only gradually as her judgement grew, that she always sent word home, and that they could not ask her to give up the life she had found; Liechen sees her courage began with the simple determination to see the world for herself",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"914": [
+{
+"id": "su_yu_balanced_her_royal_duties_and_her_work_as_a_demon_hunter_without_abandoning_either",
+"d": "Su Yu's parents tell Liechen she returned from every journey to tell them what she had seen and prepare for the next, balanced her royal responsibilities with her demon-hunting work, planned each journey carefully and never lived only as a princess nor gave up her family to become a traveller",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"915": [
+{
+"id": "su_yus_journeys_taught_her_to_protect_the_kingdom_through_its_ordinary_people_before_she_became_queen",
+"d": "The former king and queen tell Liechen that Su Yu knew the roads, villages and people beyond the capital, took their difficulties seriously, suggested better roads, rest stops and protection for remote villages, and was learning what protecting a kingdom meant long before she became queen",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"916": [
+{
+"id": "su_yus_parents_say_she_chose_her_own_roads_and_would_choose_the_person_to_share_her_life",
+"d": "Su Yu's parents tell Liechen that as she grew older she began speaking of the future, that she never believed marriage meant giving up her work, and that they hoped she would find someone who respected her independence; the story of how she knew is left for another afternoon",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"917": [
+{
+"id": "su_yu_rescues_jing_zhaoheng_and_his_guards_from_a_demon_at_the_border_and_seals_it",
+"d": "In a flashback Princess Su Yu leads her travelling group in sealing a demonic beast at the border between Jingchen Kingdom and its neighbour and treats the wounded Jing Zhaoheng and his guards; he learns who she is and is left with a lasting impression",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"918": [
+{
+"id": "jing_zhaoheng_returns_to_jingchen_to_thank_su_yu_and_asks_to_know_her_better_without_revealing_he_is_a_prince",
+"d": "Years after the border rescue the adult Jing Zhaoheng requests an audience in Jingchen to thank Su Yu and asks permission to visit again and know her better; she leaves the door open, not knowing he is a prince of the Jing Empire",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"919": [
+{
+"id": "su_yu_learns_jing_zhaoheng_is_the_prince_she_was_engaged_to_and_chooses_the_marriage_herself",
+"d": "Su Yu falls for the visitor Jing Zhaoheng and learns at a diplomatic gathering that he is the Jing prince to whom she was already engaged; angry that he hid it, she still accepts the marriage as her own choice, because she believes in him and in the peace they can build, and gives him the portrait she had made",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"920": [
+{
+"id": "su_yu_and_jing_zhaoheng_prepare_for_their_wedding_between_jingchen_and_the_neighbouring_kingdom",
+"d": "On the wedding day Su Yu and Jing Zhaoheng dress in red robes while the neighbouring kingdom's delegation arrives; she has not forgotten the truth he concealed but chooses to begin a new life with him, and he intends to earn her trust through the life they build together",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"921": [
+{
+"id": "su_yu_and_jing_zhaoheng_have_a_son_named_su_liechen_with_the_princely_name_jing_ruichen",
+"d": "Su Yu and Jing Zhaoheng build a home while she keeps travelling and he works on the concerns she brings back, learn to trust each other's independence, and have a son whom they name Su Liechen (苏烈尘), princely name Jing Ruichen: the son of two kingdoms",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"922": [
+{
+"id": "liechen_leaves_jingchen_with_su_yus_keepsakes_and_a_sense_of_belonging_among_his_grandparents",
+"d": "Liechen spends a last few days with his grandparents in Jingchen, hears stories of Su Yu as a girl, reads old records of her years at the palace, and is given a parcel of her keepsakes; he leaves with a sense of belonging and an invitation to return",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"923": [
+{
+"id": "the_group_leaves_jingchen_and_plans_a_double_village_wedding_hosted_by_the_sage_near_the_foothills",
+"d": "The group leaves Jingchen after a warm farewell from Liechen's grandparents and, in a peaceful village by the foothills, decides to hold the weddings of Xiyu and Cangyuan and of Qiumin and Ya'Xing there, with the Sage presiding",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"924": [
+{
+"id": "xiyu_and_cangyuan_are_married_in_the_village_by_the_foothills_with_the_sage_presiding",
+"d": "In a village by the foothills, in a double wedding presided over by the Sage, Xiyu and Cangyuan exchange vows before their friends and the village and become husband and wife",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"925": [
+{
+"id": "qiumin_and_yaxing_are_married_and_the_village_celebrates_both_weddings_with_a_feast",
+"d": "Qiumin and Ya'Xing exchange vows and are married, the Sage blesses the four newlyweds, the village feasts, and Xiyu and Cangyuan share a quiet moment beneath the lanterns as husband and wife",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"926": [
+{
+"id": "volume29_complete",
+"d": "Chen Wanyi reads the letter Su Yu left: Su Yu found her younger brother Su Yuan, a wandering vigilante with a daughter Su Qingyun, and Su Liechen is her son; Wanyi understands Liechen is her grandson and dies peacefully that night before she can tell Su Chengjun",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"927": [
+{
+"id": "the_wedding_party_drives_back_the_first_wave_of_demons_and_a_far_larger_demon_arrives",
+"d": "At the wedding night the party fights off a first wave of demon beasts to protect the villagers, Ya'Xing summoning Skyshard and Xiyu casting Moon Flare, until a far larger demon arrives",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"928": [
+{
+"id": "su_yuan_and_his_daughter_qingyun_fight_beside_the_group_and_qingyun_and_liechen_look_like_twins",
+"d": "A bearded man named Su Yuan and his daughter Qingyun join the fight against the enormous demon beside the wedding party, and the companions notice that Liechen and Qingyun look and fight almost identically",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"929": [
+{
+"id": "the_wedding_party_and_su_yuan_and_qingyun_destroy_the_large_demon",
+"d": "The wedding party and Qingyun combine their attacks and destroy the enormous demon, whose form shatters into nothingness",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"930": [
+{
+"id": "su_yuan_and_qingyun_introduce_themselves_and_the_wedding_party_introduces_its_companions",
+"d": "After the battle Su Yuan introduces himself and his daughter Qingyun, Xiyu introduces herself as a Moon Witch and her travelling companions, and they sit down together to talk",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"931": [
+{
+"id": "su_yuan_and_qingyun_suspect_a_lost_branch_of_the_su_clan_links_their_family_to_liechen",
+"d": "Liechen and Qingyun notice they look alike; Su Yuan says old family records hinted at a lost wider branch of the Su clan and Qingyun wonders whether their families connect through it; Liechen says he too has questions about his origins",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"932": [
+{
+"id": "su_yuan_says_the_records_only_suggest_a_distant_su_branch_and_the_group_rests",
+"d": "Su Yuan explains the old family records only suggest the possibility of a distant branch of the Su clan, Xiao Yan and Hoko note that old records are often incomplete, and Xiyu proposes they rest before talking further",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"933": [
+{
+"id": "the_group_decides_to_look_for_clues_to_the_hidden_su_branch_while_travelling_with_su_yuan_and_qingyun",
+"d": "Su Yuan and Qingyun discuss the lost Su branch with the group, speculating it may have changed surname or hidden its bloodline, and the group decides to trace it together while continuing the journey",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"934": [
+{
+"id": "su_yuan_finds_that_the_other_su_branch_under_su_heng_is_the_same_branch_as_su_yu",
+"d": "Rereading an old record Su Yuan finds a brief mention of a secondary Su branch under Su Heng's line, the same branch as Su Yu, which confirms the existence of other descendants outside the main family records; the group resolves to look for more records along their route",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"935": [
+{
+"id": "the_group_decides_to_rest_in_the_town_and_prepare_to_search_the_southern_border_for_the_lost_su_branch",
+"d": "The records place the lost Su branch's old lands near the southern border; since the roads there are unsettled the group decides to rest a few days, restock and plan the route before going",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"936": [
+{
+"id": "the_group_completes_its_preparations_to_travel_south_with_su_yuan_and_qingyun",
+"d": "The group completes its supplies, route, travel documents, talismans and caravan arrangements and prepares to leave for the southern border in two days with Su Yuan and Qingyun",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"937": [
+{
+"id": "the_group_rides_south_and_feels_the_spirit_energy_grow_restless_near_the_southern_border",
+"d": "On the southern road Su Yuan and Qingyun feel the spirit energy growing restless near the border, Xiao Yan urges caution because the records are incomplete, and Cangyuan warns someone else may be searching for the same branch",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"938": [
+{
+"id": "the_group_rests_at_a_riverside_stop_on_the_road_south_and_liechen_calls_his_companions_a_path_he_chose",
+"d": "On the road south the group shares a quiet evening meal at a riverside rest stop; Xiao Yan notes the spirit energy already feels different, and Liechen says travelling with trusted companions is something he never imagined, a path he chooses himself",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"939": [
+{
+"id": "the_group_finds_the_wounded_lanxi_ambushed_on_the_southern_road_and_lets_her_travel_with_them",
+"d": "On the southern road the group finds a woman called Lanxi (兰溪), wounded after an ambush on her way to the southern border, treats her wounds and lets her travel with them until she has recovered",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"940": [
+{
+"id": "lanxi_fights_with_the_su_family_sword_form_and_says_she_learned_it_from_a_travelling_teacher_of_a_noble_house",
+"d": "In a beast attack Lanxi uses a sword form Liechen and Su Yuan recognise as the Su family's rarely known Sword Manual; she says she learned it from a kind, strict travelling teacher from a noble house whose name she cannot recall",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"941": [
+{
+"id": "su_yuan_suspects_lanxi_is_su_yu_when_her_dinner_choices_match_su_yus_favourite_dishes",
+"d": "At dinner Lanxi unknowingly orders Su Yu's favourite dishes and feels an odd warmth; Su Yuan, whose suspicion grows stronger, says nothing and decides to wait for her to find the truth in her own time",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"942": [
+{
+"id": "su_yuan_decides_to_quietly_confirm_whether_lanxi_is_su_yu_without_telling_her",
+"d": "Watching Lanxi practise the Su demon-hunting art with Su Yu's mannerisms, and hearing she feels memories just out of reach, Su Yuan decides to keep observing and confirm his suspicion in his own way without telling her",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"943": [
+{
+"id": "su_yuan_leaves_the_group_to_return_to_jingchen_and_learn_the_truth_about_su_yus_death_and_burial",
+"d": "Su Yuan tells the group he must go back to Jingchen alone to investigate what happened to Su Yu and will rejoin them once he has an answer; Lanxi asks him to return safely and he rides out the next morning",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"944": [
+{
+"id": "su_yuan_returns_to_jingchen_learns_that_wanyi_has_died_and_says_he_needs_the_truth_about_su_yus_death",
+"d": "Su Yuan, calling Su Chengjun 'Uncle', returns to Jingchen and learns that Wanyi has died peacefully after a long decline; he says there are questions about his cousin Yuyu's death and he needs to know the truth",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"945": [
+{
+"id": "su_yus_coffin_in_the_jingchen_mausoleum_is_empty_and_su_yuan_vows_to_find_out_whether_lanxi_is_su_yu",
+"d": "In Su Yu's mausoleum Su Yuan finds the coffin empty apart from the lining, ceremonial items and her personal pendant, concludes that her death was concealed and that someone took her body, and vows to uncover the truth and whether Lanxi is Su Yu",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"946": [
+{
+"id": "su_yuans_letter_tells_the_group_su_yus_coffin_is_empty_and_her_death_was_not_as_recorded",
+"d": "A letter from Su Yuan reaches the group telling them Wanyi has died and that Su Yu's coffin in the Jingchen mausoleum is empty, so her death was not as recorded; Liechen is deeply unsettled, Lanxi feels an unexplained unease, and Su Yuan stays in Jingchen to investigate",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"947": [
+{
+"id": "liechen_grows_at_ease_with_lanxi_and_wonders_who_she_truly_is",
+"d": "On the road south Liechen feels increasingly at ease with Lanxi and finds her strangely familiar, while she and Qingyun become close friends; the party begins to feel like family, but he wonders who Lanxi truly is",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"948": [
+{
+"id": "lanxi_finds_a_plum_blossom_pendant_she_does_not_remember_packing_and_liechen_begins_to_suspect",
+"d": "Lanxi finds a small plum blossom pendant among her things that she does not remember packing and has the feeling she has held before; Liechen recognises the Su family design and a thread of suspicion begins to form in his mind",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"949": [
+{
+"id": "qingyun_and_lanxi_good_naturedly_compete_to_teach_hoko_herbs_and_routes",
+"d": "Qingyun and Lanxi compete over who will teach Hoko, one with herbs and the other with a safer route, while Liechen watches and Hoko enjoys being the centre of attention",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"950": [
+{
+"id": "hoko_senses_a_sealed_spatial_path_linked_to_luiterra_that_nobody_else_can_sense",
+"d": "On the road toward the western highlands Hoko senses a path sealed away by space itself that may be linked to Luiterra and feels as if it has been waiting for him; the group chooses not to enter it for now, but wonders why only he can sense it",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"951": [
+{
+"id": "the_group_rests_for_a_day_after_the_strange_sensation_in_the_mountain_pass_and_calls_itself_family",
+"d": "After the strange sensation in the mountain pass the group sets aside pursuit for a day of rest and says it is more than a band of companions now, a family that will face whatever waits beyond Yilong, Jingchen or Luiterra together",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"952": [
+{
+"id": "volume30_complete",
+"d": "In a flashback and the present Su Yuan, who lets Su Chengjun believe Liechen is his son, reveals to the reader that Liechen is his nephew, Su Yu's child, that the Su family bloodline carries a demon's curse (no normal ageing, extreme resilience), and that Su Yu survived her coffin but lost her memories; Su Yuan becomes an off-party ally",
+"t": "event",
+"p": false,
+"s": "art"
+}
 ]
 };
 const HOOK_TITLES = {"1": "The Witch Beneath Eight Moons", "2": "Title to Confirm", "3": "Title to Confirm", "4": "Title to Confirm", "5": "The Crimson Fairy", "6": "Rage", "7": "Title to Confirm", "8": "Title to Confirm", "9": "Title to Confirm", "10": "Title to Confirm", "11": "Title to Confirm", "12": "Title to Confirm", "13": "Title to Confirm", "14": "Title to Confirm", "15": "Title to Confirm", "16": "Title to Confirm", "17": "The Prisoner", "18": "Title to Confirm", "19": "Xiyu's Thoughts", "20": "A Deep Bond", "21": "Warming Up to Him", "22": "Bonded", "23": "Exploring the Ice Temple", "24": "Accepting Fate", "25": "The Frozen Passage", "26": "Teleportation", "27": "Title to Confirm", "28": "Deeply Weakened", "29": "The Price of Love", "30": "Title and Script to Confirm", "31": "The Ritual Chamber", "32": "Embracing Her Feelings", "33": "Rainbow Dream", "34": "Heinous Intent", "35": "Gratification", "36": "Xiao Tian's Memories", "37": "The Duty of a Lesser Male", "38": "Communication", "39": "Return to the Island"};

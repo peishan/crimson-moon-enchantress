@@ -54,6 +54,8 @@ chapterOf(484).battle = [{key:'mountain_demon'}];   // comic 032: the four chann
 chapterOf(745).battle = [{key:'ward_sentinel'},{key:'ancient_sentinel'},{key:'ward_sentinel'}];   // Volume 24 comic 022: the stone guardians of the second anchor (battle added by the game)
 chapterOf(734).battle = [{key:'ancient_sentinel'},{key:'ward_sentinel'},{key:'ward_sentinel'}];   // Volume 24 comic 011: the stone guardians of the ravine (battle added by the game)
 chapterOf(727).battle = [{key:'demonic_beast'},{key:'demonic_beast'},{key:'demonic_beast'}];   // Volume 24 comic 004: the corrupted spirit beasts (battle added by the game)
+chapterOf(829).battle = [{key:'spirit_wolf'},{key:'spirit_wolf'},{key:'corrupted_beast'}];   // Volume 26 comic 026: the first pack of corrupted spirit beasts (battle added by the game)
+chapterOf(830).battle = [{key:'frenzied_spirit_beast'},{key:'corrupted_beast'},{key:'corrupted_beast'},{key:'spirit_wolf'}];   // Volume 26 comic 027: the larger pack and its mutated alpha (battle added by the game)
 chapterOf(729).battle = [{key:'ancient_sentinel'},{key:'ward_sentinel'}];   // Volume 24 comic 006: the shrine's guardian construct (battle added by the game)
 chapterOf(721).battle = [{key:'hired_fighter'},{key:'hired_fighter'},{key:'hired_fighter'}];   // Volume 23 comic 021: the counterfeit workshop (battle added by the game)
 chapterOf(671).battle = [{key:'ward_sentinel'},{key:'sparring_construct'},{key:'ward_sentinel'},{key:'sparring_construct'}];   // Volume 21 comic 021: the hidden corridor of stone guardians (battle added by the game)
@@ -125,7 +127,7 @@ function applyStoryStates(n){
   G.ritual = G.ritual || {left:null, done:false}; G.away = G.away || {};
   if(CH_RITUAL[n]!==undefined){ G.ritual.left = G.ritual.left===null ? CH_RITUAL[n] : Math.min(G.ritual.left, CH_RITUAL[n]); msgs.push('⏳ The ritual deadline: '+G.ritual.left+' day'+(G.ritual.left===1?'':'s')+' left.'); }
   if(n>=RITUAL_DONE_CH && G.ritual.left!==null && !G.ritual.done){ G.ritual.done = true; msgs.push('⏳ The ritual is completed. The deadline no longer applies.'); }
-  (CH_BACK[n]||[]).forEach(id => { if(G.away[id]){ delete G.away[id]; if(G.party.includes(id) && !G.active.includes(id) && activeCount()<activeSlots()) G.active.push(id); msgs.push('⚓ '+CHARACTERS[id].n+' is found, recuperating, and rejoins the party.'); } });
+  (CH_BACK[n]||[]).forEach(id => { if(G.away[id]){ delete G.away[id]; if(G.party.includes(id) && !G.active.includes(id) && activeCount()<activeSlots()) G.active.push(id); msgs.push('⚓ '+CHARACTERS[id].n+(id === 'suliechen' ? (n >= 839 ? ' is back with the group after his time away and rejoins the party.' : ' is reunited with the group at Songfeng Waystation and rejoins the party.') : ' is found, recuperating, and rejoins the party.')); } });
   Object.keys(CH_AWAY[n]||{}).forEach(id => { G.away[id] = CH_AWAY[n][id]; G.active = G.active.filter(x => x!==id); msgs.push('⚓ '+CHARACTERS[id].n+' stays behind: '+CH_AWAY[n][id]); });
   return msgs;
 }

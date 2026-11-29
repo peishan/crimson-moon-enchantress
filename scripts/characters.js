@@ -160,7 +160,7 @@ const CHARACTERS = {
    {id:'silent_veil',n:'Silent Veil',icon:'🌫️',mp:12,kind:'support',tgt:'allies',fx:[{k:'buff',stat:'def',m:1.25,d:3},{k:'ward',d:3}],req:{lvl:1},desc:'Hides the party\'s presence: allies take less damage for a few turns and resist status effects. (Out of battle it has no effect yet.)'},
    {id:'subdue_not_slay',n:'Subdue, Not Slay',icon:'🕸️',mp:14,kind:'support',tgt:'foe',hpBelow:.35,fx:[{k:'subdue'}],req:{lvl:1},sig:true,desc:'UNIQUE. Subdues a weakened enemy instead of killing it: it is captured alive and leaves the fight (bosses cannot be captured, only bound). Captured foes give their drops twice and +25% XP when the battle is won. Only usable on a foe at 35% HP or below.'},
   ],
-  passive:'Restraint: the bind and slow effects he applies last one turn longer. He does not take the killing blow if he can avoid it.'},
+  passive:'Restraint: the bind and slow effects he applies last one turn longer. He does not take the killing blow if he can avoid it. Su blood (after Volume 30): the Su family\'s demon curse runs in him: he does not age normally and is exceptionally hard to kill, so once per battle a blow that would drop him leaves him at 1 HP.'},
  /* ===== VOLUME 4 GUEST: HOKO (author: Scout / Explorer). A western explorer of Luiterra, freed in Volume 1; guides the party through the Ice Temple. Temporary guest (extra seat, GUESTS in core.js). ===== */
  hoko:{
   vol2:true, guest:true, n:'Hoko', zh:'', icon:'🧭', title:'Explorer of Luiterra',

@@ -36,11 +36,13 @@ function restAt(id){
   const p = placeById(id); if(!p || !p.open()) return ['That place is not open to you yet.'];
   if(!placeHere(p)) return ['The party is not there. They are at '+WHERE_NAME[where()]+'.'];
   const c = restPrice(p); if(G.gold < c) return ['A room at '+p.n+' costs '+c+' gold.'];
-  G.gold -= c; G.rests = (G.rests||0) + 1; restoreParty(); G.heat = Math.max(0, (G.heat||0) - 40); advanceTime(8); save();
+  G.gold -= c; G.rests = (G.rests||0) + 1; restoreParty(); G.heat = Math.max(0, (G.heat||0) - 40 - (marriedAtRest() ? 20 : 0)); advanceTime(8); save();
   const out = ['🛏️ The party rests at '+p.n+(c ? ' (-'+c+'g)' : ' (free)')+'. HP and MP fully restored. The hours pass: '+timeLabel()+'.'];
   if(typeof nextBanter === 'function'){ const bt = nextBanter(); if(bt.length){ out.push.apply(out, bt); save(); } }
   return out;
 }
+/* married couples in the party rest a little better: Xiyu's heat eases more when Cangyuan is with her (marriage at chapter 924) */
+const marriedAtRest = () => !!(G.flags && G.flags.xiyu_and_cangyuan_are_married_in_the_village_by_the_foothills_with_the_sage_presiding && G.party.includes('cangyuan') && !isAway('cangyuan'));
 const restAtInn = () => restAt('fairy');   // the Wilds tab's rest button
 function mealAt(id){
   const p = placeById(id); if(!p || p.kind !== 'tavern' || !placeHere(p)) return [];

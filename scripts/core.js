@@ -150,6 +150,8 @@ const PAIR_SYN = [
   {a:'dongyue', b:'xiaotian', pct:.05, label:'Sworn brothers',  open:() => true},
   {a:'dongyue', b:'xiyu',     pct:.02, label:'Friends',         open:() => G.ch >= 70},
   {a:'yaxing', b:'qiumin', pct:.06, label:'Together by choice', open:() => !!(G.flags && G.flags.yaxing_qiumin_together)},
+  {a:'yaxing', b:'qiumin', pct:.04, label:'Married', open:() => !!(G.flags && G.flags.qiumin_and_yaxing_are_married_and_the_village_celebrates_both_weddings_with_a_feast)},
+  {a:'xiyu', b:'cangyuan', pct:.04, label:'Married', open:() => !!(G.flags && G.flags.xiyu_and_cangyuan_are_married_in_the_village_by_the_foothills_with_the_sage_presiding)},
   {a:'xiaotian', b:'yaxing', pct:.05, label:'Brothers in arms', open:() => G.ch >= 30},   // brotherly bond only (author: not romantic)   // a friendly bond, minor effect
 ];
 const pairSynActive = (p, ids) => ids.includes(p.a) && ids.includes(p.b) && p.open();

@@ -11798,6 +11798,15 @@ const HOOKS = {
 "s": "art"
 }
 ],
+"937": [
+{
+"id": "the_group_rides_south_and_feels_the_spirit_energy_grow_restless_near_the_southern_border",
+"d": "On the southern road Su Yuan and Qingyun feel the spirit energy growing restless near the border, Xiao Yan urges caution because the records are incomplete, and Cangyuan warns someone else may be searching for the same branch",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
 "938": [
 {
 "id": "the_group_rests_at_a_riverside_stop_on_the_road_south_and_liechen_calls_his_companions_a_path_he_chose",
@@ -11838,6 +11847,15 @@ const HOOKS = {
 {
 "id": "su_yuan_decides_to_quietly_confirm_whether_lanxi_is_su_yu_without_telling_her",
 "d": "Watching Lanxi practise the Su demon-hunting art with Su Yu's mannerisms, and hearing she feels memories just out of reach, Su Yuan decides to keep observing and confirm his suspicion in his own way without telling her",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"943": [
+{
+"id": "su_yuan_leaves_the_group_to_return_to_jingchen_and_learn_the_truth_about_su_yus_death_and_burial",
+"d": "Su Yuan tells the group he must go back to Jingchen alone to investigate what happened to Su Yu and will rejoin them once he has an answer; Lanxi asks him to return safely and he rides out the next morning",
 "t": "event",
 "p": false,
 "s": "art"
@@ -11901,6 +11919,24 @@ const HOOKS = {
 {
 "id": "hoko_senses_a_sealed_spatial_path_linked_to_luiterra_that_nobody_else_can_sense",
 "d": "On the road toward the western highlands Hoko senses a path sealed away by space itself that may be linked to Luiterra and feels as if it has been waiting for him; the group chooses not to enter it for now, but wonders why only he can sense it",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"951": [
+{
+"id": "the_group_rests_for_a_day_after_the_strange_sensation_in_the_mountain_pass_and_calls_itself_family",
+"d": "After the strange sensation in the mountain pass the group sets aside pursuit for a day of rest and says it is more than a band of companions now, a family that will face whatever waits beyond Yilong, Jingchen or Luiterra together",
+"t": "event",
+"p": false,
+"s": "art"
+}
+],
+"952": [
+{
+"id": "volume30_complete",
+"d": "In a flashback and the present Su Yuan, who lets Su Chengjun believe Liechen is his son, reveals to the reader that Liechen is his nephew, Su Yu's child, that the Su family bloodline carries a demon's curse (no normal ageing, extreme resilience), and that Su Yu survived her coffin but lost her memories; Su Yuan becomes an off-party ally",
 "t": "event",
 "p": false,
 "s": "art"
